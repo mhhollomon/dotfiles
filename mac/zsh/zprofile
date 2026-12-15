@@ -5,3 +5,16 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 
 # Github token
 [ -f "$HOME/bin/git_askpass" ] && export GET_ASKPASS=$HOME/bin/git_askpass
+
+alias python=python3.14
+
+labssh() {
+    TARGET=willow.tail77215d.ts.net 
+    if ping -c 1 -W 2000 "$TARGET" > /dev/null 2>&1; then
+        #
+    else
+        TARGET="10.0.0.41"
+    fi
+
+    ssh mhh@$TARGET
+}
