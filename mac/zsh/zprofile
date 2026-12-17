@@ -18,3 +18,8 @@ labssh() {
 
     ssh mhh@$TARGET
 }
+
+dropssh() {
+    TARGET="161.35.14.251"
+    ssh mhh@$TARGET
+}
