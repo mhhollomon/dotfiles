@@ -17,6 +17,10 @@ case $NODE in
         ;;
 esac
 
+if which pnpm > /dev/null; then
+    alias pdev="pnpm run dev"
+fi
+
 if [[ -x ~/.bash_local_aliases ]]; then
     . ~/.bash_local_aliases
 fi
