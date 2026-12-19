@@ -21,6 +21,10 @@ if which pnpm > /dev/null; then
     alias pdev="pnpm run dev"
 fi
 
+if [ -f /usr/bin/supervisorctl ]; then
+    alias supctl=supervisorctl
+fi
+
 if [[ -x ~/.bash_local_aliases ]]; then
     . ~/.bash_local_aliases
 fi

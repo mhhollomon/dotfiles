@@ -137,7 +137,7 @@ fi
 #
 # Merge in any X11 resources
 #
-if [ -f ~/.Xdefaults ] && [ -x /usr/bin/xrdb ]; then
+if [ $(hostname) != 'atproto' ] && [ -f ~/.Xdefaults ] && [ -x /usr/bin/xrdb ]; then
     xrdb -merge ~/.Xdefaults
 fi
 
