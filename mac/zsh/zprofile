@@ -20,6 +20,17 @@ labssh() {
 }
 
 dropssh() {
+    # Connect to the Digital Ocean Droplet
     TARGET="161.35.14.251"
     ssh mhh@$TARGET
+}
+
+deskssh() {
+    # Connect to Windows 11 Powershell
+    ssh -l mhhol -p 2222 markdesk.tail77215d.ts.net
+}
+
+wslssh() {
+    # Connect to the WSL2 Debian VM
+    ssh -l mhhol -p 2223 markdesk.tail77215d.ts.net
 }
