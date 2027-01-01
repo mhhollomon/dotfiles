@@ -142,10 +142,6 @@ global_find()
     fi
 }
 
-if [ -f "/google/devshell/bashrc.google" ]; then
-    source "/google/devshell/bashrc.google"
-fi
-
 if [ -f ~/.bashrc ]; then
     . ~/.bashrc
 fi
@@ -211,6 +207,20 @@ check_config()
             fi
             )
         fi
+    fi
+}
+
+#
+# Shortcut to update the system
+#
+updsys()
+{
+    sudo apt update
+    PKG_CNT=$(sudo apt list --upgradable | wc -l)
+    if (( PKG_CNT > 1 )); then
+        sudo apt dist-upgrade
+    else
+        echo "Nothing to upgrade"
     fi
 }
 

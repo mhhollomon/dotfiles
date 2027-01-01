@@ -115,9 +115,6 @@ alias la='ls -A'
 alias l='ls -CF'
 
 # Alias definitions.
-# You may want to put all your additions into a separate file like
-# ~/.bash_aliases, instead of adding them here directly.
-# See /usr/share/doc/bash-doc/examples in the bash-doc package.
 
 if [ -f ~/.bash_aliases ]; then
     . ~/.bash_aliases
@@ -139,20 +136,6 @@ fi
 #
 if [ $(hostname) != 'atproto' ] && [ -f ~/.Xdefaults ] && [ -x /usr/bin/xrdb ]; then
     xrdb -merge ~/.Xdefaults
-fi
-
-if [ -f "/google/devshell/bashrc.google" ]; then
-  source "/google/devshell/bashrc.google"
-fi
-
-# The next line updates PATH for the Google Cloud SDK.
-if [ -f "${HOME}/google-cloud-sdk/path.bash.inc" ]; then
-    . ${HOME}/google-cloud-sdk/path.bash.inc
-fi
-
-# The next line enables shell command completion for gcloud.
-if [ -f '/home/mhh/google-cloud-sdk/completion.bash.inc' ]; then
-    . '/home/mhh/google-cloud-sdk/completion.bash.inc'
 fi
 
 export NVM_DIR="$HOME/.nvm"
